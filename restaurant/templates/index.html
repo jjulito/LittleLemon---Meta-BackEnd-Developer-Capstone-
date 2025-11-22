@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon Restaurant - Backend API</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 800px;
+            width: 100%;
+        }
+        h1 {
+            color: #495E57;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        h2 {
+            color: #F4CE14;
+            background-color: #495E57;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin: 30px 0 20px 0;
+        }
+        .endpoint {
+            background-color: #f8f9fa;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #495E57;
+        }
+        .endpoint strong {
+            color: #495E57;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .method {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .get { background-color: #61affe; color: white; }
+        .post { background-color: #49cc90; color: white; }
+        .put { background-color: #fca130; color: white; }
+        .delete { background-color: #f93e3e; color: white; }
+        .note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍋 Little Lemon Restaurant</h1>
+        <p class="subtitle">Backend API - Meta Capstone Project</p>
+        
+        <h2>📋 Available API Endpoints</h2>
+        
+        <h3 style="color: #495E57; margin-top: 25px;">🔓 Menu Endpoints (Public)</h3>
+        
+        <div class="endpoint">
+            <strong><span class="method get">GET</span> /api/menu/items</strong>
+            <p>Get all menu items</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method post">POST</span> /api/menu/items</strong>
+            <p>Create a new menu item</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method get">GET</span> /api/menu/items/{id}</strong>
+            <p>Get specific menu item</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method put">PUT</span> /api/menu/items/{id}</strong>
+            <p>Update menu item</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method delete">DELETE</span> /api/menu/items/{id}</strong>
+            <p>Delete menu item</p>
+        </div>
+        
+        <h3 style="color: #495E57; margin-top: 25px;">🔐 Booking Endpoints (Authentication Required)</h3>
+        
+        <div class="endpoint">
+            <strong><span class="method get">GET</span> /api/booking/tables/</strong>
+            <p>Get all bookings</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method post">POST</span> /api/booking/tables/</strong>
+            <p>Create a new booking</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method get">GET</span> /api/booking/tables/{id}/</strong>
+            <p>Get specific booking</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method put">PUT</span> /api/booking/tables/{id}/</strong>
+            <p>Update booking</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method delete">DELETE</span> /api/booking/tables/{id}/</strong>
+            <p>Delete booking</p>
+        </div>
+        
+        <h3 style="color: #495E57; margin-top: 25px;">🔑 Authentication Endpoints</h3>
+        
+        <div class="endpoint">
+            <strong><span class="method post">POST</span> /api/auth/users/</strong>
+            <p>Register new user</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method post">POST</span> /api/auth/token/login/</strong>
+            <p>Login and get authentication token</p>
+        </div>
+        
+        <div class="endpoint">
+            <strong><span class="method post">POST</span> /api/auth/token/logout/</strong>
+            <p>Logout (invalidate token)</p>
+        </div>
+        
+        <div class="note">
+            <strong>📝 Note:</strong> For protected endpoints, include the header:<br>
+            <code>Authorization: Token YOUR_TOKEN_HERE</code>
+        </div>
+    </div>
+</body>
+</html>
