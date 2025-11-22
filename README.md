@@ -3,6 +3,11 @@
 ## Description
 This is the backend API for the Little Lemon Restaurant, built with Django and Django REST Framework. It handles menu management, table bookings, and user authentication.
 
+This project is part of the **Meta Back-End Developer Capstone**.
+
+## Author
+**Octavio Mosqueda**
+
 ## Features
 - **Menu Management**: Create, read, update, and delete menu items.
 - **Table Booking**: Manage table reservations.
