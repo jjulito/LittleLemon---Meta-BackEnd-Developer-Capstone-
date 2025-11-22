@@ -26,7 +26,7 @@ class BookingViewTest(TestCase):
         self.client = APIClient()
         self.user = User.objects.create_user(username='testuser', password='testpassword')
         self.client.force_authenticate(user=self.user)
-        Booking.objects.create(name="John", no_of_guests=2, booking_date="2025-12-25T19:00:00Z")
+        Booking.objects.create(name="Juli", no_of_guests=2, booking_date="2025-12-25T19:00:00Z")
 
     def test_get_bookings_authenticated(self):
         response = self.client.get('/api/booking/tables/')

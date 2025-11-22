@@ -16,9 +16,9 @@ class MenuModelTest(TestCase):
 class BookingModelTest(TestCase):
     def test_create_booking(self):
         booking = Booking.objects.create(
-            name="John Doe",
+            name="Juli",
             no_of_guests=4,
             booking_date=datetime(2025, 12, 25, 19, 0, 0)
         )
-        self.assertEqual(booking.name, "John Doe")
+        self.assertEqual(booking.name, "Juli")
         self.assertEqual(booking.no_of_guests, 4)
